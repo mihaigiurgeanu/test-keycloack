@@ -1,6 +1,8 @@
 test-keycloack
 ==============
 
+I should not be able to commit this line
+
 This is a show-case setup of server to server authentication
 using [Keycloack](https://www.keycloak.org).
 
